@@ -1,4 +1,4 @@
-# Lab 1.4: n8n Advanced Memory - Long-Term Memory Demonstration
+# n8n Advanced Memory - Long-Term Memory Demonstration
 
 ![](./images/banner.jpg)
 
@@ -6,7 +6,6 @@
 
 In this lab, we will be creating a workflow that demonstrates how you can integrate simple memory in n8n. You have already seen examples of basic memory integration. Now, in this lab, we will be showing you an example of long-term memory.
 
-**Key Difference:** In the previous lab, when you create a new session, the memory will vanish. However, in this lab, even after you create a new session, the memory will stay and persist.
 
 ## Key Differences: Short-Term Memory vs Long-Term Memory
 
@@ -64,7 +63,7 @@ Now let's import the pre-built workflow into n8n:
 
 #### Step 1: Previous Lab
 
-In the previous lab, your workflow was like this, as you can see in the image below:
+In your workflow was like this, as you can see in the image below:
 
 ![](./images/flow.png)
 
